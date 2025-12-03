@@ -10,13 +10,13 @@
     "test": "jest"
   },
   "codegenConfig": {
-     "name": "NativeFunctionsSpec",
-     "type": "modules",
-     "jsSrcsDir": "specs",
-     "android": {
-       "javaPackageName": "com.nativefunctions"
-     }
-   },
+    "name": "AppSpecs",
+    "type": "modules",
+    "jsSrcsDir": "specs",
+    "android": {
+      "javaPackageName": "com.sampleapp.specs"
+    }
+  },
   "dependencies": {
     "react": "19.1.1",
     "react-native": "0.82.1",

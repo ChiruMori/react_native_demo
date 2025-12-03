@@ -8,7 +8,8 @@ import {
   Text,
 } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import NativeFuctions from './specs/NativeFuctions';
+// import NativeFuctions from './specs/NativeFuctions';
+import NativeCppFunctions from './specs/NativeCppFunctions';
 import { useState } from 'react';
 
 function App() {
@@ -35,11 +36,19 @@ function AppContent() {
         value={val}
         onChangeText={setVal}
       />
-      <Button
+      {/* <Button
         title="发送到 Native"
         onPress={() => {
           const result = NativeFuctions.hello(val);
           console.log('Result from Native:', result);
+          setResTxt(result);
+        }}
+      /> */}
+      <Button
+        title="发送到 NativeCpp"
+        onPress={() => {
+          const result = NativeCppFunctions.helloCpp(val);
+          console.log('Result from NativeCpp:', result);
           setResTxt(result);
         }}
       />
