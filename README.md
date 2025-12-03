@@ -1,5 +1,7 @@
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+> CPP 桥接部分与 Java 桥接部分代码不兼容，如需使用 Java Native ，则需要从 [c02c4eafb29edb8bc4027ee69e9c38215141ec24](https://github.com/ChiruMori/react_native_demo/commit/c02c4eafb29edb8bc4027ee69e9c38215141ec24) 创建分支
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
